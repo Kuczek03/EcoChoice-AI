@@ -73,7 +73,7 @@ This project relies on **Google Gemini Flash API** to perform natural language p
 
 3. **Install dependencies:**
    ```bash
-   pip install -r requirements.txt
+   pip install streamlit google-genai python-dotenv
    ```
 
 4. **Set up your environment variables:**
